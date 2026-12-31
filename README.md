@@ -1,4 +1,4 @@
-# Face Verification (Siamese Network) - Easy Run Guide
+# Face Verification - Easy Run Guide
 
 Ye project check karta hai ki webcam ke saamne **wahi insaan (tum)** hai ya nahi.
 
